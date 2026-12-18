@@ -50,3 +50,21 @@ Internet ছাড়াই computer lab-এর সব PC এক room-এ — ac
 ## License
 
 MIT — `LICENSE` দেখুন।
+
+## Code signing policy
+
+Windows build (`P2Jora.exe`) GitHub Actions workflow
+`.github/workflows/build-windows.yml` দিয়ে এই repository-র source থেকে
+তৈরি হয় এবং artifact হিসেবে upload হয়।
+
+- **Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org)** — signing অনুমোদন হলে প্রতিটি release build ওই পথেই sign হবে।
+- **Team roles:** Author ও reviewer — Md Sadek Hossain Pranto ([@xolvekart](https://github.com/xolvekart)); approver-ও তিনিই। অন্য কারো signing request অনুমোদনের অধিকার নেই।
+- শুধু এই repository-র tagged release থেকে তৈরি artifact-ই sign করা হবে; বাইরের বা হাতে বানানো binary sign হবে না।
+- Signing-এর আগে প্রতিটি release-এর source ও build log যাচাই করা হয়।
+
+## Privacy
+
+- কোনো account লাগে না, কোনো personal data collect হয় না।
+- File, photo আর message সরাসরি device থেকে device-এ যায় (peer-to-peer); কোনো server-এ upload, store বা log হয় না।
+- Online room-এর signaling server শুধু দুই পক্ষকে পরিচয় করিয়ে দেয় — file/message server দেখতে পারে না।
+- কোনো analytics, tracking বা advertising নেই।
