@@ -1,0 +1,83 @@
+# P2Jora browser form — Netlify static deploy
+# এই folder-টাই publish directory। Build command নেই: index.html
+# আগেই build-web.mjs দিয়ে বানানো থাকে (signaling URL সহ)।
+[build]
+  publish = "."
+
+# Share link root-এই খোলে: https://<domain>/?online=CODE
+# তাই SPA redirect লাগে না। অজানা path-এ সৎ 404-ই ভালো।
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    # WebRTC + camera (QR scan ভবিষ্যতে) নিজের origin-এই সীমাবদ্ধ
+    Permissions-Policy = "camera=(self), microphone=(), geolocation=()"
+
+# index.html কখনো পুরোনো cache থেকে নয় — deploy-এর পর প্রতিবার
+# নতুন version আসবে (পুরোনো tab/cache-এ ভাঙা UI আটকে থাকবে না)
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-cache, must-revalidate"
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache, must-revalidate"
+
+# Favicon / share image — browser ও share preview যেন ঠিকমতো পায়
+[[headers]]
+  for = "/favicon.png"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+[[headers]]
+  for = "/apple-touch-icon.png"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+[[headers]]
+  for = "/og-image.png"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/favicon.ico"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+[[headers]]
+  for = "/favicon.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+[[headers]]
+  for = "/robots.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+# App download — Android APK ও Windows exe একই site থেকে
+[[headers]]
+  for = "/downloads/P2Jora.apk"
+  [headers.values]
+    Content-Type = "application/vnd.android.package-archive"
+    Content-Disposition = "attachment; filename=\"P2Jora.apk\""
+    Cache-Control = "no-cache, must-revalidate"
+[[headers]]
+  for = "/downloads/P2Jora.exe"
+  [headers.values]
+    Content-Type = "application/octet-stream"
+    Content-Disposition = "attachment; filename=\"P2Jora.exe\""
+    Cache-Control = "no-cache, must-revalidate"
+
+# পুরনো download link (rename-এর আগে share করা) — নতুন নামে redirect
+[[redirects]]
+  from = "/downloads/P2Jora-Native.exe"
+  to = "/downloads/P2Jora.exe"
+  status = 301
+  force = true

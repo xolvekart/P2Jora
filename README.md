@@ -1,0 +1,52 @@
+# P2Jora
+
+Internet ছাড়াই computer lab-এর সব PC এক room-এ — account ছাড়া, cloud-এ upload ছাড়া, সরাসরি PC থেকে PC-তে file, photo, message আর code পাঠানোর tool।
+
+মূল focus: একই LAN-এ ৩০–৫০টা lab PC, internet না থাকলেও software install থাকলেই কাছের room নিজে থেকে দেখা যায়, tap করলেই join request যায়। দূরের device-এর জন্য online room-ও আছে: code, QR বা share link দিয়ে join।
+
+**Live:** https://p2jora.netlify.app (Windows/Android download ওখানেই)
+
+## Form
+
+| Form | কোথায় | কীভাবে |
+|---|---|---|
+| Desktop native | `desktop/native/` | Go + WebView2, নিজের window, portable exe (install/admin লাগে না), Ctrl+Alt+J hide/show |
+| Desktop portable | `desktop/` | Bun compile, browser-এ UI খোলে, portable exe |
+| Android | `mobile/` | একই Go core (gomobile) + Java WebView shell, APK |
+| Web | `web/` | Browser form, online room (কাছের LAN room browser-এ চলে না, software লাগে) |
+| Online server | `signaling/` | শুধু পরিচয় করিয়ে দেয়, file/message server দিয়ে যায় না |
+
+মূল UI + offline core: `app/` (Bold Poster design)।
+
+## কীভাবে কাজ করে
+
+- **কাছের room (offline):** একই LAN/Wi-Fi-তে host room খুললে কাছের device-এর list-এ room দেখা যায় — code টাইপ বা scan লাগে না, tap করলেই join request যায়। Internet, Bluetooth বা Wi-Fi Direct লাগে না।
+- **Online room:** ৮-character random code, QR আর share link (`?online=CODE`)। Signaling server শুধু দুই পক্ষকে পরিচয় করিয়ে দেয়; message/file যায় সরাসরি peer-to-peer WebRTC data channel-এ (DTLS encrypted)। Server file/message দেখতে পারে না, জমাও রাখে না।
+
+## নিরাপত্তা
+
+- Room-এ ঢুকতে host approval বাধ্যতামূলক — অনুমতি ছাড়া কেউ ঢুকতে পারে না, Allow একে একে।
+- দুই screen-এ একই ৪-digit matching code (key exchange / DTLS fingerprint থেকে)।
+- Room lock আর ঐচ্ছিক PIN; PIN যাচাই হয় সরাসরি host-এর কাছে, server PIN দেখে না।
+- File সরাসরি পৌঁছায় (আলাদা accept prompt নেই), transfer শেষে SHA-256 checksum মিলিয়ে যাচাই হয়।
+- কাছের room-এর message/file encrypted (ECDH থেকে session key)।
+
+## Build / run
+
+- **App (dev):** `cd app && node server.mjs` → `http://127.0.0.1:8977/`
+- **Desktop native:** `desktop/native/README.md` দেখুন (`node build.mjs`)
+- **Desktop portable:** `desktop/README.md` দেখুন (`node build.mjs`)
+- **Android:** `mobile/README.md` দেখুন (`node build.mjs`, JDK/Android SDK/NDK লাগে)
+- **Web:** `cd web && node build-web.mjs https://p2jora.onrender.com`
+- **Signaling:** `cd signaling && node server.mjs` (env: `PORT`, `ALLOWED_ORIGINS`, `METERED_APP_NAME`, `METERED_API_KEY` — কোনো credential code-এ নেই)
+
+## সৎ সীমা
+
+- Online server free tier-এ — ঘুমিয়ে গেলে প্রথম room খুলতে ৩০–৬০ সেকেন্ড লাগতে পারে।
+- TURN relay quota মাসে 500 MB (Metered free, card ছাড়া)। সরাসরি connection হলে quota খরচ হয় না; quota শেষ হলে strict NAT-এ online join আটকাতে পারে, কাছের room তখনো চলবে।
+- Online file browser memory-তে জমে — খুব বড় file-এ সীমা আছে।
+- Desktop exe এখনো unsigned — Windows SmartScreen-এ More info → Run anyway লাগতে পারে; firewall prompt-এ Allow access (Private network) দিতে হবে।
+
+## License
+
+MIT — `LICENSE` দেখুন।

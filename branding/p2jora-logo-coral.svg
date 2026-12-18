@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 512" role="img" aria-label="P2Jora by XolveKart">
+<title>P2Jora by XolveKart</title>
+<rect width="512" height="512" rx="112" fill="#F6F1E7"/>
+<rect x="7" y="7" width="498" height="498" rx="106" fill="none" stroke="#DCD1BC" stroke-width="14"/>
+<path d="M140 330 Q256 130 372 330" fill="none" stroke="#17171A" stroke-width="17" stroke-dasharray="2 42" stroke-linecap="round"/>
+<circle cx="140" cy="342" r="72" fill="#17171A"/>
+<circle cx="372" cy="342" r="72" fill="#FF5A36"/>
+<circle cx="140" cy="262" r="17" fill="#F6F1E7" stroke="#17171A" stroke-width="13"/>
+<circle cx="372" cy="262" r="17" fill="#F6F1E7" stroke="#17171A" stroke-width="13"/>
+<text x="592" y="262" font-family="'Bricolage Grotesque','Hind Siliguri',system-ui,sans-serif" font-size="252" font-weight="800" letter-spacing="-4"><tspan fill="#17171A">P2</tspan><tspan fill="#FF5A36">Jora</tspan></text>
+<text x="600" y="392" font-family="'Bricolage Grotesque','Hind Siliguri',system-ui,sans-serif" font-size="66" font-weight="600" letter-spacing="26" fill="#6F6759">BY XOLVEKART</text>
+</svg>

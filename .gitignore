@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output / binaries
+*.exe
+*.apk
+*.aar
+*.ico
+*.zip
+p2jora-linux
+p2jora-native-linux
+P2Jora-data/
+dist/
+build/
+*.syso
+
+# Toolchain downloads (mobile build)
+mobile/tools/
+
+# Screenshots / test output
+screenshots/
+test-output/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.bak

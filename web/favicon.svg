@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="P2Jora">
+<title>P2Jora</title>
+<rect width="512" height="512" rx="112" fill="#07142b"/>
+<path d="M150 336 Q256 128 362 336" fill="none" stroke="#c8f542" stroke-width="30" stroke-dasharray="0.1 52" stroke-linecap="round"/>
+<circle cx="150" cy="352" r="88" fill="#c8f542"/>
+<circle cx="362" cy="352" r="88" fill="#ff6a3d"/>
+<circle cx="150" cy="352" r="29" fill="#07142b"/>
+<circle cx="362" cy="352" r="29" fill="#07142b"/>
+</svg>

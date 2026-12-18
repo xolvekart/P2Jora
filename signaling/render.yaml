@@ -1,0 +1,34 @@
+# P2Jora signaling — Render free web service (Blueprint)
+# Deploy: Render Dashboard -> New -> Blueprint, repo select করলে এই file
+# থেকেই service তৈরি হবে। অথবা manually Web Service বানিয়ে নিচের
+# setting গুলো বসালেও একই ফল।
+services:
+  - type: web
+    name: p2jora-signaling
+    runtime: node
+    plan: free
+    # signaling folder repo-র root-এ না থাকলে rootDir ঠিক করে দিতে হবে
+    # (যেমন rootDir: signaling)। Repo root-এ folder-টাই থাকলে লাগবে না।
+    buildCommand: "true"   # কোনো dependency নেই, build লাগে না
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Frontend domain জানা গেলে বসবে, যেমন https://p2jora.netlify.app
+      # ততদিন default (*) চলবে — server.mjs-এর default।
+      - key: ALLOWED_ORIGINS
+        sync: false
+      # TURN এখন ছাড়া। পরে লাগলে TURN_URLS + TURN_SECRET বসালেই হবে,
+      # code বদল লাগবে না (README দেখুন)।
+      - key: TURN_URLS
+        sync: false
+      - key: TURN_SECRET
+        sync: false
+      # Metered Open Relay TURN (free 20 GB/month)। দুটোই বসালে
+      # Metered-ই অগ্রাধিকার পাবে TURN_URLS-এর উপর। Value এখানে নয়,
+      # Render dashboard-এর Environment-এ বসবে (README দেখুন)।
+      - key: METERED_APP_NAME
+        sync: false
+      - key: METERED_API_KEY
+        sync: false

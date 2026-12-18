@@ -1,0 +1,20 @@
+# P2Jora
+
+> P2Jora connects all PCs in a computer lab directly over LAN or Wi-Fi with no internet, so files, photos and messages go straight from PC to PC. No account, no cloud upload. Main focus: offline lab rooms for 30-50 PCs. An online room with a code, QR or link is also available.
+
+## Download (free)
+
+- [Windows software (8 MB)](https://p2jora.netlify.app/downloads/P2Jora.exe): install on lab PCs for the offline LAN room. No internet needed after install.
+- [Android app (25 MB)](https://p2jora.netlify.app/downloads/P2Jora.apk): same offline room on the same Wi-Fi or LAN, plus online room.
+
+## How it works
+
+1. Install the Windows software on the lab PCs (same LAN cable, router or Wi-Fi; internet not required).
+2. One person creates the nearby room.
+3. The room appears in the list on the other PCs; tap to join, the host approves with a matching code, then files and messages go directly device to device.
+
+The browser version at https://p2jora.netlify.app/ runs the online room only (code, QR or link join). The offline lab room needs the installed software, because a browser cannot discover devices on a LAN.
+
+## Brand
+
+- Official site: https://p2jora.netlify.app/

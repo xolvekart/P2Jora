@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P2Jora — Brand Sheet</title>
+<link rel="icon" type="image/svg+xml" href="p2jora-icon.svg">
+<style>
+:root{--paper:#e6efdb;--ink:#14301c;--deep:#1b4332;--deep2:#24573f;--lime:#65a30d;
+--limeb:#84cc16;--limesoft:#ecfccb;--muted:#4a6b52;--line:#c9dcb4;--card:#fbfdf6;
+--sans:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;
+--display:"Baloo Da 2","Hind Siliguri",system-ui,-apple-system,"Segoe UI","Noto Sans Bengali",sans-serif}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);
+background-image:radial-gradient(rgba(20,48,28,.13) 1.2px,transparent 1.2px);
+background-size:22px 22px;padding:28px 20px 44px;line-height:1.6}
+.wrap{max-width:980px;margin:0 auto}
+h1{font-family:var(--display);font-size:30px;color:var(--deep)}
+.sub{color:var(--muted);margin:4px 0 22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:20px}
+.card.dark{background:var(--deep);border-color:var(--deep);color:var(--paper)}
+.card h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.card.dark h2{color:#a7c4a0}
+.card img.logo{max-width:100%;height:auto;display:block}
+.icons{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap}
+.icons figure{text-align:center;font-size:12px;color:var(--muted);font-weight:700}
+.card.dark .icons figure{color:#a7c4a0}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:12px}
+.sw{border-radius:14px;padding:12px;border:1.5px solid var(--line);background:#fff}
+.sw i{display:block;height:44px;border-radius:9px;margin-bottom:8px;border:1px solid rgba(20,48,28,.12)}
+.sw b{display:block;font-size:14px}.sw span{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;color:var(--muted)}
+.sw p{font-size:12.5px;color:var(--muted)}
+ul{padding-left:20px}li{margin:5px 0}
+.clear{position:relative;border:1.5px dashed var(--lime);border-radius:14px;padding:34px;display:grid;place-items:center}
+.clear img{width:120px}
+.clear small{position:absolute;color:var(--lime);font-weight:700;font-size:12px}
+.donts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.dont{border:1.5px solid var(--line);border-radius:14px;padding:14px;text-align:center;background:#fff}
+.dont img{width:76px;height:76px}
+.dont p{font-size:12.5px;color:var(--muted);margin-top:8px}
+.stretch{transform:scaleX(1.45)}.recolor{filter:hue-rotate(140deg) saturate(2)}
+.shadow{filter:drop-shadow(6px 8px 4px rgba(0,0,0,.55))}.rotate{transform:rotate(18deg)}
+.full{grid-column:1/-1}
+footer{color:var(--muted);font-size:13px;text-align:center;padding-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>P2Jora — Brand Sheet</h1>
+  <p class="sub">P2P + “জোড়া” — দুটো device জোড়া লাগা। Icon-এ রাডার ring, sweep, আর লাইনে জোড়া দুটো node। XolveKart শুধু byline, P2Jora-র নিজের রঙ সবুজ।</p>
+
+  <div class="grid">
+    <section class="card">
+      <h2>Primary logo — হালকা background</h2>
+      <img class="logo" src="png/p2jora-logo.png" alt="P2Jora by XolveKart logo">
+    </section>
+    <section class="card dark">
+      <h2>Primary logo — গাঢ় background</h2>
+      <img class="logo" src="png/p2jora-logo-dark.png" alt="P2Jora by XolveKart logo, dark version">
+    </section>
+
+    <section class="card">
+      <h2>Icon — হালকা background-এ</h2>
+      <div class="icons">
+        <figure><img src="png/p2jora-icon-128.png" width="96" height="96" alt="P2Jora icon tile"><figcaption>Tile (app icon)</figcaption></figure>
+        <figure><img src="png/p2jora-icon-light-512.png" width="96" height="96" alt="P2Jora icon, light"><figcaption>Transparent light</figcaption></figure>
+      </div>
+    </section>
+    <section class="card dark">
+      <h2>Icon — গাঢ় background-এ</h2>
+      <div class="icons">
+        <figure><img src="png/p2jora-icon-128.png" width="96" height="96" alt="P2Jora icon tile"><figcaption>Tile (app icon)</figcaption></figure>
+        <figure><img src="png/p2jora-icon-dark-512.png" width="96" height="96" alt="P2Jora icon, dark"><figcaption>Transparent dark</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="card full">
+      <h2>রঙ — কোনটা কোথায়</h2>
+      <div class="swatches">
+        <div class="sw"><i style="background:#1b4332"></i><b>Deep Green</b><span>#1B4332</span><p>Icon tile, প্রধান button, “P2”</p></div>
+        <div class="sw"><i style="background:#24573f"></i><b>Deep Green 2</b><span>#24573F</span><p>Tile gradient-এর নিচের দিক, hover</p></div>
+        <div class="sw"><i style="background:#65a30d"></i><b>Lime</b><span>#65A30D</span><p>“Jora”, link, accent (হালকা bg)</p></div>
+        <div class="sw"><i style="background:#84cc16"></i><b>Bright Lime</b><span>#84CC16</span><p>Node-এর লাইন, sweep (গাঢ় bg)</p></div>
+        <div class="sw"><i style="background:#e6efdb"></i><b>Paper</b><span>#E6EFDB</span><p>Page background, গাঢ় bg-তে লেখা</p></div>
+        <div class="sw"><i style="background:#ecfccb"></i><b>Lime Soft</b><span>#ECFCCB</span><p>মাঝের node, হালকা highlight</p></div>
+        <div class="sw"><i style="background:#14301c"></i><b>Ink</b><span>#14301C</span><p>মূল লেখা</p></div>
+        <div class="sw"><i style="background:#4a6b52"></i><b>Muted</b><span>#4A6B52</span><p>Byline, ছোট লেখা</p></div>
+      </div>
+      <p style="margin-top:12px;color:var(--muted);font-size:13.5px">XolveKart-এর neon purple/blue P2Jora-র logo/UI-তে ব্যবহার হবে না — byline-এ শুধু নাম থাকবে, যাতে দুটো brand গুলিয়ে না যায়।</p>
+    </section>
+
+    <section class="card">
+      <h2>Typography</h2>
+      <ul>
+        <li><b>Wordmark:</b> “P2” Deep Green + “Jora” Lime, extra-bold rounded sans (Baloo Da 2 থাকলে সেটা, না হলে system sans)।</li>
+        <li><b>Byline:</b> “BY XOLVEKART”, ছোট, letter-spacing বেশি, Muted রঙ।</li>
+        <li><b>UI লেখা:</b> Hind Siliguri থাকলে সেটা, না হলে system font — কখনো font download নয় (offline চলবে)।</li>
+        <li>নাম সবসময় <b>P2Jora</b> — “P2 Jora”, “P2jora” বা “P2JORA” নয় (byline ছাড়া)।</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Clear space ও ছোট size</h2>
+      <div class="clear">
+        <small style="top:8px">x</small><small style="bottom:8px">x</small>
+        <small style="left:12px">x</small><small style="right:12px">x</small>
+        <img src="png/p2jora-icon-256.png" alt="P2Jora icon clear space">
+      </div>
+      <p style="margin-top:10px;color:var(--muted);font-size:13.5px">চারপাশে অন্তত icon-এর প্রস্থের ¼ (x) ফাঁকা জায়গা। Icon 16px পর্যন্ত চেনা যায়; তার নিচে ব্যবহার নয়। Wordmark সহ logo কমপক্ষে 96px চওড়া।</p>
+    </section>
+
+    <section class="card full">
+      <h2>ভুল ব্যবহার — এগুলো নয়</h2>
+      <div class="donts">
+        <div class="dont"><img class="stretch" src="png/p2jora-icon-128.png" alt=""><p>টেনে লম্বা/চ্যাপ্টা করা নয়</p></div>
+        <div class="dont"><img class="recolor" src="png/p2jora-icon-128.png" alt=""><p>রঙ বদলানো নয়</p></div>
+        <div class="dont"><img class="shadow" src="png/p2jora-icon-128.png" alt=""><p>ভারী shadow/glow নয়</p></div>
+        <div class="dont"><img class="rotate" src="png/p2jora-icon-128.png" alt=""><p>ঘোরানো নয়</p></div>
+        <div class="dont"><img src="png/p2jora-icon-light-512.png" alt="" style="background:#65a30d;border-radius:14px"><p>একই রঙের bg-তে বসানো নয়</p></div>
+      </div>
+    </section>
+  </div>
+
+  <footer>P2Jora by XolveKart — account ছাড়া, cloud upload ছাড়া, সরাসরি device থেকে device-এ।</footer>
+</div>
+</body>
+</html>

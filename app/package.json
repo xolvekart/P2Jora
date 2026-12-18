@@ -1,0 +1,1 @@
+{"description":"P2Jora Signal Room UI wired to the offline LAN core. No external dependencies.","name":"p2jora-app","private":true,"scripts":{"start":"node server.mjs","test":"node test-e2e.mjs"},"type":"module"}

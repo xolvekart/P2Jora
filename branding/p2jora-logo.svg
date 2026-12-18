@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 512" role="img" aria-label="P2Jora by XolveKart">
+<title>P2Jora by XolveKart</title>
+<g>
+<title>P2Jora</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4332"/><stop offset="1" stop-color="#24573f"/></linearGradient><clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath></defs><rect width="512" height="512" rx="112" fill="url(#g)"/>
+<g clip-path="url(#tile)">
+<path d="M205 307 L170.3 110.0 A200 200 0 0 1 395.2 245.2 Z" fill="#84cc16" fill-opacity=".26"/>
+<circle cx="205" cy="307" r="72" fill="none" stroke="#e6efdb" stroke-opacity=".35" stroke-width="11"/><circle cx="205" cy="307" r="128" fill="none" stroke="#e6efdb" stroke-opacity=".35" stroke-width="11"/><circle cx="205" cy="307" r="184" fill="none" stroke="#e6efdb" stroke-opacity=".35" stroke-width="11"/>
+<circle cx="350.0" cy="420.3" r="15" fill="#84cc16" fill-opacity=".8"/>
+</g>
+<line x1="205" y1="307" x2="360" y2="152" stroke="#84cc16" stroke-width="24" stroke-linecap="round"/>
+<circle cx="360" cy="152" r="54" fill="#fbfdf6"/>
+<circle cx="360" cy="152" r="25" fill="#65a30d"/>
+<circle cx="205" cy="307" r="58" fill="#ecfccb"/>
+<circle cx="205" cy="307" r="27" fill="#1b4332"/>
+</g>
+<text x="592" y="262" font-family="'Baloo Da 2','Hind Siliguri',system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans',sans-serif" font-size="252" font-weight="800" letter-spacing="-4"><tspan fill="#1b4332">P2</tspan><tspan fill="#65a30d">Jora</tspan></text>
+<text x="600" y="392" font-family="'Baloo Da 2','Hind Siliguri',system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans',sans-serif" font-size="66" font-weight="600" letter-spacing="26" fill="#4a6b52">BY XOLVEKART</text>
+</svg>

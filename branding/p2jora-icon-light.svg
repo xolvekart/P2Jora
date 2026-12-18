@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="P2Jora">
+<title>P2Jora</title>
+
+<g>
+<path d="M205 307 L170.3 110.0 A200 200 0 0 1 395.2 245.2 Z" fill="#65a30d" fill-opacity=".20"/>
+<circle cx="205" cy="307" r="72" fill="none" stroke="#1b4332" stroke-opacity=".28" stroke-width="11"/><circle cx="205" cy="307" r="128" fill="none" stroke="#1b4332" stroke-opacity=".28" stroke-width="11"/><circle cx="205" cy="307" r="184" fill="none" stroke="#1b4332" stroke-opacity=".28" stroke-width="11"/>
+<circle cx="350.0" cy="420.3" r="15" fill="#65a30d" fill-opacity=".8"/>
+</g>
+<line x1="205" y1="307" x2="360" y2="152" stroke="#65a30d" stroke-width="24" stroke-linecap="round"/>
+<circle cx="360" cy="152" r="54" fill="#65a30d"/>
+<circle cx="360" cy="152" r="25" fill="#fbfdf6"/>
+<circle cx="205" cy="307" r="58" fill="#1b4332"/>
+<circle cx="205" cy="307" r="27" fill="#ecfccb"/>
+</svg>

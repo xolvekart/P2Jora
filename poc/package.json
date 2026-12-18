@@ -1,0 +1,1 @@
+{"description":"P2Jora rebuild proof-of-concept: offline LAN room discovery, host-approved join, encrypted message and file transfer. No dependencies.","name":"p2jora-offline-core-poc","private":true,"scripts":{"test":"node test.mjs"},"type":"module","version":"0.1.0"}

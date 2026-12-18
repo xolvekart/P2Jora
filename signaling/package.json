@@ -1,0 +1,1 @@
+{"description":"P2Jora online room signaling — introduction only, chat/files go peer-to-peer","engines":{"node":">=18"},"name":"p2jora-signaling","private":true,"scripts":{"start":"node server.mjs","test":"node test-online.mjs"},"type":"module","version":"1.0.0"}
