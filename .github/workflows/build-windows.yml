@@ -33,7 +33,7 @@ jobs:
         run: |
           pip install Pillow
           New-Item -ItemType Directory -Force mobile/android/res/drawable-nodpi, app/screenshots | Out-Null
-          python web/make-favicon.py
+          python -X utf8 web/make-favicon.py
       - name: Build P2Jora.exe
         shell: pwsh
         working-directory: desktop/native
