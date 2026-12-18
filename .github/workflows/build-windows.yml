@@ -1,0 +1,46 @@
+name: Build Windows exe
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "desktop/native/**"
+      - "app/index.html"
+      - "web/make-favicon.py"
+      - ".github/workflows/build-windows.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: desktop/native/src/go.mod
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate icon from source
+        shell: pwsh
+        run: |
+          pip install Pillow
+          New-Item -ItemType Directory -Force mobile/android/res/drawable-nodpi, app/screenshots | Out-Null
+          python web/make-favicon.py
+      - name: Build P2Jora.exe
+        shell: pwsh
+        working-directory: desktop/native
+        run: node build.mjs windows
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: P2Jora-Windows
+          path: desktop/native/P2Jora.exe
+          if-no-files-found: error
