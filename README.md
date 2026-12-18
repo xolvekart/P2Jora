@@ -1,5 +1,35 @@
 # P2Jora
 
+**Offline LAN file sharing for computer labs — no internet, no account, no cloud upload.**
+
+P2Jora puts every PC in a computer lab into one room over the local network (cable or Wi-Fi). Install the software on each PC, one person creates a room, and everyone else sees it in a nearby-rooms list and taps to request to join — no codes to type, no internet needed. Files, photos, messages and code go directly from PC to PC. Built for labs of 30–50 PCs where the internet is missing, slow, or not allowed during class.
+
+For devices that are not on the same network, there is also an **online room**: join with an 8-character code, QR, or share link. The signaling server only introduces the two sides; files and messages travel peer-to-peer over an encrypted WebRTC data channel.
+
+**Live site & downloads:** https://p2jora.netlify.app (Windows + Android)
+
+![P2Jora home screen](docs/screenshots/home-desktop.png)
+
+![Online room join dialog](docs/screenshots/online-room.png)
+
+### Features
+
+- **Nearby rooms (offline):** rooms on the same LAN/Wi-Fi appear automatically — tap to send a join request. No internet, Bluetooth, or Wi-Fi Direct needed.
+- **Online rooms:** 8-character random code, QR code, and share link.
+- **Host approval:** nobody enters without the host allowing them, one by one.
+- **Matching code:** both screens show the same 4-digit code derived from the key exchange.
+- **Room lock + optional PIN**, verified directly with the host.
+- **Direct transfer:** files arrive without an extra accept prompt; SHA-256 checksum verified after transfer.
+- **No account, no tracking, no ads.** Nothing is uploaded to or stored on a server.
+- **Forms:** Windows desktop app (portable exe, no install/admin), Android app, and a web version for online rooms.
+
+> Note: the browser version cannot discover nearby LAN rooms (browsers cannot scan the local network) — offline lab rooms need the installed Windows/Android software. The Windows exe is currently unsigned, so SmartScreen may show a warning: **More info → Run anyway**.
+
+বাংলা বিবরণ নিচে আছে।
+
+---
+
+
 Internet ছাড়াই computer lab-এর সব PC এক room-এ — account ছাড়া, cloud-এ upload ছাড়া, সরাসরি PC থেকে PC-তে file, photo, message আর code পাঠানোর tool।
 
 মূল focus: একই LAN-এ ৩০–৫০টা lab PC, internet না থাকলেও software install থাকলেই কাছের room নিজে থেকে দেখা যায়, tap করলেই join request যায়। দূরের device-এর জন্য online room-ও আছে: code, QR বা share link দিয়ে join।
